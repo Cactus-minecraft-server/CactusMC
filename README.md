@@ -2,11 +2,11 @@
 > This repository is a **work‑in‑progress** (non‑functional) and an experimental project by beginners. It is under
 > active development; expect changes and incomplete features.
 
-# 🎮 Copper: Minecraft Server in Rust
+# 🎮 Cactus: Minecraft Server in Rust
 
 ## Introduction 🎯
 
-Copper is an attempt to build a Minecraft server in Rust. The goal is to explore Rust for game server development and
+Cactus is an attempt to build a Minecraft server in Rust. The goal is to explore Rust for game server development and
 show how to implement a complex game protocol in a performant and safe way. Rust is known for strong memory safety
 without sacrificing speed, which makes it a solid fit for servers that care about reliability.
 
@@ -19,7 +19,7 @@ without sacrificing speed, which makes it a solid fit for servers that care abou
 
 ## License 📄
 
-Copper is licensed under the Mozilla Public License Version 2.0. See the `LICENSE` file for details.
+Cactus is licensed under the Mozilla Public License Version 2.0. See the `LICENSE` file for details.
 
 ## Acknowledgements 🙏
 
@@ -33,4 +33,4 @@ of their respective owners.
 
 ---
 
-For questions or comments, open an issue or email: [minecraft.cactus@proton.me](mailto:minecraft.cactus@proton.me)
+For questions or comments, open an issue or email: [cactusmc@proton.me](mailto:cactusmc@proton.me)
